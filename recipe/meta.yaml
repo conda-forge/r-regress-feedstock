@@ -3,7 +3,7 @@
 
 package:
   name: r-regress
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: dc8be9201b667080facebf9d42ee1d0974d3fe5a6d0daa744fbc9c098281422c
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
